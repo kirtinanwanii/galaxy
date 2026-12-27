@@ -37,19 +37,19 @@ galaxy/
 
 ### Run Locally
 
-1. Clone the repository:
+1. **Clone the repository:**
 
    ```bash
- git clone https://github.com/kirtinanwanii/galaxy.git
+   git clone https://github.com/kirtinanwanii/galaxy.git
    ```
 
-2. Navigate to the project directory:
+2. **Navigate to the project directory:**
 
    ```bash
    cd galaxy
    ```
 
-3. Run the Python script:
+3. **Run the Python script:**
 
    ```bash
    python galaxy.py

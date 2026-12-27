@@ -40,7 +40,7 @@ galaxy/
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/galaxy.git
+ git clone https://github.com/kirtinanwanii/galaxy.git
    ```
 
 2. Navigate to the project directory:
@@ -55,7 +55,7 @@ galaxy/
    python galaxy.py
    ```
 
-##  Dependencies
+## Dependencies
 
 This project uses Python's built-in libraries, so no additional installations are required.
 
